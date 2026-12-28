@@ -1,0 +1,32 @@
+ZEDCOM-VideoAgent-AI — Rename-only rebuild report
+
+Source archive: OpenMontage-main.zip
+Output archive: ZEDCOM-VideoAgent-AI.zip
+Output folder: /mnt/data/ZEDCOM-VideoAgent-AI
+Source files: 2312
+Output files: 2312
+ZIP CRC verification: PASS
+Package metadata verification: PASS
+
+Files with intentional branding/metadata edits:
+- PROJECT_CONTEXT.md: Project identity references updated; architecture and module inventory retained
+- README.md: Primary README product title updated; upstream links and original examples retained
+- config.yaml: Configuration header branding updated; settings unchanged
+- remotion-composer/package-lock.json: Lockfile root package identity synchronized; dependency graph unchanged
+- remotion-composer/package.json: Remotion package name and description updated; dependencies/scripts unchanged
+- setup.py: Python distribution metadata name changed to zedcom-videoagent-ai
+
+Preservation policy:
+- All 2,312 source files were retained.
+- No source modules, tests, pipeline manifests, schemas, skills, assets, or provider adapters were intentionally removed.
+- Python import/module names, runtime environment variable names, cache paths, provider identifiers, and upstream URLs were preserved to avoid breaking compatibility.
+- The original OpenMontage name may still appear in upstream attribution, technical compatibility identifiers, tests, and third-party provenance.
+
+Not performed:
+- No dependencies installed.
+- Python compileall syntax check: PASS (all Python files compiled; temporary bytecode removed).\n- Focused network-safety tests: 6 passed, 1 skipped (the live-API test was correctly skipped).\n- Full test-suite collection did not complete within the available execution window; no full-suite result is claimed.\n- No npm build, video render, or API/provider call was run.
+- No paid services, publishing, credential use, or external network activity initiated.
+
+Next validation stage:
+- Run isolated, offline-safe static/import checks and the test suite in a controlled environment, with network-dependent tests disabled.
+- The available Node runtime was v22.16.0, below the Remotion package's declared Node range (^22.23.4, ^24.22.1, or ^26.12.1); Remotion build remains blocked pending a compatible Node version.\n- Install no dependencies until the target Windows build environment and package-lock behavior have been reviewed.\n- Validate Windows-specific setup separately before claiming a Windows-ready executable.

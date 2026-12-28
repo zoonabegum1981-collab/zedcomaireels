@@ -1,0 +1,47 @@
+appId: com.zedcom.videoagent
+productName: ZEDCOM VideoAgent AI
+copyright: Copyright © 2026 ZEDCOM VideoAgent AI
+
+directories:
+  output: release
+  buildResources: build
+
+files:
+  - electron/**/*
+  - package.json
+
+extraResources:
+  - from: dist
+    to: dist
+    filter:
+      - "**/*"
+  - from: dist-server
+    to: dist-server
+    filter:
+      - "**/*"
+  - from: .env.example
+    to: .env.example
+
+asar: true
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+  artifactName: "${productName}-Setup-${version}-${arch}.${ext}"
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: ZEDCOM VideoAgent AI
+  deleteAppDataOnUninstall: false
+
+portable:
+  artifactName: "${productName}-Portable-${version}-${arch}.${ext}"

@@ -1,0 +1,6 @@
+{
+  "name": "ZEDCOM VideoAgent AI",
+  "description": "3D automated YouTube Shorts, Instagram Reels, and Facebook Reels production studio with customizable avatars, synchronized voiceovers, viral trend detection, autonomous agents, comment automation, and channel analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
